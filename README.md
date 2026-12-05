@@ -40,9 +40,9 @@ CodeSafe bewahrt deine Passwörter, 2FA-Codes und Zugangsdaten verschlüsselt in
 
 Unter [**Releases**](https://github.com/mhaase-software/CodeSafe/releases/latest) oder auf [mhaase.ch/codesafe](https://mhaase.ch/codesafe/#download):
 
-- **CodeSafe-Setup-1.2.1.exe** – Setup mit Startmenü-Eintrag (Adminrechte nötig)
-- **CodeSafe-1.2.1.msi** – für Intune oder Gruppenrichtlinien
-- **CodeSafe-1.2.1-Portable.zip** – eine Datei, keine Installation, läuft auch vom USB-Stick
+- **CodeSafe-Setup-1.2.3.exe** – Setup mit Startmenü-Eintrag (Adminrechte nötig)
+- **CodeSafe-1.2.3.msi** – für Intune oder Gruppenrichtlinien
+- **CodeSafe-1.2.3-Portable.zip** – eine Datei, keine Installation, läuft auch vom USB-Stick
 
 CodeSafe ist nicht digital signiert. Windows SmartScreen zeigt deshalb beim ersten Start eine Warnung: **Weitere Informationen → Trotzdem ausführen**. Die SHA-256-Prüfsumme steht bei jedem Release.
 
@@ -52,7 +52,7 @@ CodeSafe ist nicht digital signiert. Windows SmartScreen zeigt deshalb beim erst
 
 **Merk dir dein Master-Passwort.** Ohne Passwort lässt sich der Tresor nicht öffnen, auch nicht durch mhaase software. Dasselbe gilt für Schlüsseldatei oder YubiKey, wenn du sie einschaltest.
 
-CodeSafe wurde selbst geprüft. Eine unabhängige externe Prüfung steht noch aus.
+CodeSafe wurde von mhaase software selbst geprüft, aber nicht von einer unabhängigen externen Stelle. Mach regelmässig eigene Sicherungskopien deines Tresors an einem zweiten Ort.
 
 ## Datenschutz
 
@@ -62,10 +62,17 @@ CodeSafe arbeitet nur auf deinem Computer, nutzt kein Internet und sendet keine 
 
 - Häufige Fragen: [mhaase.ch/codesafe/#faq](https://mhaase.ch/codesafe/#faq)
 - Fehler gefunden oder eine Idee? [Issue eröffnen](https://github.com/mhaase-software/CodeSafe/issues) oder an kontakt@mhaase.ch schreiben.
+- **Sicherheitslücke gefunden?** Bitte nicht als öffentliches Issue, sondern direkt an kontakt@mhaase.ch. / *Found a security flaw? Please do not open a public issue, write to kontakt@mhaase.ch.*
 
 ---
 
 CodeSafe ist Freeware. Der Quellcode ist nicht öffentlich. Verwendete Bausteine: libsodium über NSec, Yubico.YubiKey, Konscious.Security.Cryptography.Argon2.
-Die Software wird ohne Gewähr zur Verfügung gestellt.
+
+## Haftungsausschluss / Disclaimer
+
+CodeSafe ist gratis und wird ohne Gewähr zur Verfügung gestellt, so wie es ist. Es gibt keine Zusicherung, dass CodeSafe fehlerfrei, sicher oder für einen bestimmten Zweck geeignet ist. Soweit das Gesetz es zulässt, haftet mhaase software nicht für Schäden aus der Nutzung, insbesondere nicht für Datenverlust, einen Tresor, der sich nicht mehr öffnen lässt, verlorene Zugänge oder die Folgen von Sicherheitslücken. Vorbehalten bleibt die zwingende Haftung nach Schweizer Recht, etwa bei Absicht oder grober Fahrlässigkeit. Es gilt Schweizer Recht.
+
+*CodeSafe is free and provided "as is", without warranty of any kind. To the extent permitted by law, mhaase software accepts no liability for damage resulting from its use, in particular for data loss, a vault that can no longer be opened, lost logins or the consequences of security flaws. Mandatory liability under Swiss law remains unaffected. Swiss law applies. The German text is legally binding.*
+
 
 © 2026 [mhaase software](https://mhaase.ch) · Ein Code. Alle Zugänge.
